@@ -1,0 +1,658 @@
+/* ----------------------------- Reset & Global --------------------------------- */
+html, body, .main {
+  scrollbar-width: none;
+}
+body {
+    overflow-y: scroll;
+}
+/* ----------------------------- Navbar --------------------------------- */
+.navbar {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 10300;
+}
+
+.nav-link.nav-text {
+  color: #666;
+  text-decoration: none;
+  position: relative;
+  padding: 0 !important;
+  margin: 0 15px;
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+}
+
+.nav-link.nav-text.active {
+  color: black;
+}
+
+.nav-link.nav-text.active::after {
+  content: "";
+  position: absolute;
+  bottom: 4px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #ffc908;
+  border-radius: 2px;
+
+}.navbar-brand {
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-brand .brand-text {
+  font-size: 1.5rem;   /* adjust size */
+  margin: 0;
+  line-height: 1;
+}
+
+.navbar-nav .nav-link {
+  padding: 0.5rem 1rem;
+}
+
+/* ----------------------------- Buttons --------------------------------- */
+.login-btn {
+  display: inline-block;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+  border: 2px solid #ffc908;
+  background-color: white;
+}
+
+.login-btn:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.signupchoice-btn {
+  display: inline-block;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+  background-color: #ffc408;
+  border: 2px solid #ffc908;
+}
+
+.signupchoice-btn:hover {
+  background-color: #ffc908;
+  border: 2px solid #ffc908;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+/* ----------------------------- Homepage --------------------------------- */
+.homepage {
+  display: flex;
+  flex-direction: row;
+  margin-top: 0;
+  min-height: 100vh;
+  width: 100vw;
+}
+
+.left-content {
+  width: 50%;
+  padding: 40px;
+  display: flex;
+  margin-top:10%;
+  flex-direction: column;
+  justify-content: center;
+  font: 3rem, sans-serif;
+}
+
+.right-content {
+  width: 50%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  font-size: 3.5rem;
+}
+
+.left-content p {
+  font-size: 2rem;
+}
+
+/* ----------------------------- Map --------------------------------- */
+.leaflet-tooltip.shop-tooltip {
+  background-color: #fff;
+  color: #333;
+  font-weight: bold;
+  border: 1px solid #ccc;
+  padding: 4px 8px;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.map-wrapper {
+  width: 75%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#map {
+  width: 100%;
+  height: 100%;
+}
+
+/* ----------------------------- Animated List (Homepage Text Slider) --------------------------------- */
+.content {
+  font-size: 3rem;
+}
+
+.content ol {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  --height: 3.8rem;
+  height: var(--height);
+  line-height: var(--height);
+  overflow: hidden;
+}
+
+.content ol li {
+  animation: slide-up 12s infinite;
+}
+
+@keyframes slide-up {
+  0%, 15%   { transform: translateY(10%); }
+  15%, 30%  { transform: translateY(-100%); }
+  30%, 45%  { transform: translateY(-200%); }
+  45%, 60%  { transform: translateY(-300%); }
+  60%, 75%  { transform: translateY(-400%); }
+  75%, 100% { transform: translateY(-400%); }
+}
+
+.content ol li span {
+  font-weight: 600;
+  background: linear-gradient(to right, #f7c700, #e74008);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  white-space: nowrap;
+}
+
+/* ----------------------------- Homepage Service --------------------------------- */
+.homepage-service {
+  background-color: black;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100%;
+  color: #ccc;
+}
+
+.homepage-card {
+  height: 50%;
+  width: 50%;
+}
+
+/* ----------------------------- Signup Choice --------------------------------- */
+.signup-choice-main {
+  min-height: 100vh;
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup-choice-form {
+  gap: 25px;
+  width: 500px;
+  border-radius: 16px;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.signup-choice-links {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: 100%;
+  width: 100%;
+}
+
+.signup-choice-back {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #666;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.signup-choice-back:hover {
+  color: #000;
+  text-decoration: underline;
+}
+
+.signup-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding: 12px 20px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  color: black;
+  width: 100%;
+}
+
+.signup-btn.vendor {
+  background-color: #ffc908;
+  border: 2px solid #ffc908;
+}
+
+.signup-btn.user {
+  background-color: white;
+  border: 2px solid #ffc908;
+}
+
+.signup-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+.back {
+  display: flex;
+  flex-direction: row;
+  text-decoration: none !important; 
+  align-items: center;
+  color: #000;
+  gap: 2px;
+  font-size: large;
+}
+
+.back:hover {
+  text-decoration: none !important;
+}
+
+.back:hover .backicon {
+  transform: translateX(-5px);
+ transition: transform 0.2s cubic-bezier(0.23, 1, 0.32, 1);    
+}
+
+.backtext{
+  text-decoration: none !important;
+  font-weight: 600;
+}
+
+.backtext:hover{
+  text-decoration: none !important;
+}
+ 
+/* ----------------------------- Service Page --------------------------------- */
+.service-main {
+  display: flex;
+  height: 100vh;
+}
+
+/* ----------------------------- User Signup --------------------------------- */
+/* user Signup Page Layout */
+.usersignup-main {
+  display: flex;
+  height: 100vh;
+  /* font-family: Arial, sans-serif; */
+}
+
+/* Left half */
+.usersignup-main .content.left {
+  background-color: #e0e0e0; /* placeholder for image */
+  width: 50%;
+}
+
+/* Right half with yellow circle */
+.content-right {
+  width: 50%;
+  /* background-color: #e77b08; */
+  border-top-left-radius: 50%;
+  border-bottom-left-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  border: solid;
+   /* overflow: hidden;  */
+}
+/* =================== FORM =================== */
+
+.user-form-container {
+  background: transparent; /* No white box */
+  width: 100%;
+  max-width: 400px;
+  text-align: left;
+}
+
+.user-form-container h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.user-form-container p {
+  text-align: center;
+  color: #555;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Labels */
+.user-form label {
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: #333;
+  margin-bottom: 5px;
+  display: block;
+}
+
+/* Inputs */
+.user-form input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 1rem;
+  border: 1px solid #333;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.user-form input:focus {
+  border-color: #e77b08;
+  outline: none;
+  box-shadow: 0 0 4px rgba(231, 64, 8, 0.3);
+}
+/* Button */
+.create-account-btn {
+  width: 100%;
+  /* background: linear-gradient(to right, #f7c700, #f05c2b); */
+  /* background-color: #ffc908; */
+  color: white;
+  font-weight: 600;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.create-account-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Login link */
+.login-link {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: #444;
+}
+
+.login-link a {
+  color: black;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* ----------------------------- Vendor Signup --------------------------------- */
+/* Vendor Signup Page Layout */
+.vendorsignup-main {
+  display: flex;
+  height: 100vh;
+  /* font-family: Arial, sans-serif; */
+}
+
+/* Left half */
+.vendorsignup-main .content.left {
+  background-color: #e0e0e0; /* placeholder for image */
+  width: 50%;
+}
+
+/* Right half with yellow circle */
+.content-right {
+  width: 50%;
+  /* background-color: #e77b08; */
+  border-top-left-radius: 50%;
+  border-bottom-left-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  border: solid;
+   /* overflow: hidden;  */
+}
+/* =================== FORM =================== */
+
+.vendor-form-container {
+  background: transparent; /* No white box */
+  width: 100%;
+  max-width: 400px;
+  text-align: left;
+}
+
+.vendor-form-container h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.vendor-form-container p {
+  text-align: center;
+  color: #555;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Labels */
+.vendor-form label {
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: #333;
+  margin-bottom: 5px;
+  display: block;
+}
+
+/* Inputs */
+.vendor-form input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 1rem;
+  border: 1px solid #333;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.vendor-form input:focus {
+  border-color: #e77b08;
+  outline: none;
+  box-shadow: 0 0 4px rgba(231, 64, 8, 0.3);
+}
+/* Button */
+.create-account-btn {
+  width: 100%;
+  /* background: linear-gradient(to right, #f7c700, #f05c2b); */
+  background-color: #ffc908;
+  color: white;
+  font-weight: 600;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.create-account-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Login link */
+.login-link {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: #444;
+}
+
+.login-link a {
+  color: black;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+.login-link a{
+  text-decoration: none;
+}
+
+
+/* -------------------------------- Login ------------------------------------- */
+.login-main {
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.login-card-main{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background-color: #e77b08; */
+  border: solid;
+  border-radius: 20px;
+  height: 90%;
+  width: 90%;
+}
+.login-card {
+  width: 30%;
+  height: 90%;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+
+.login-form-container h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+.login-form{
+  text-align: left;
+}
+.login-form-container p {
+  text-align: center;
+  color: #555;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+.login-form label {
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: #333;
+  margin-bottom: 5px;
+  display: block;
+}
+.login-form input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 1rem;
+  border: 1px solid #333;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+.signup-link a:hover{
+  text-decoration: underline;
+}
+.signup-link {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: #444;
+}
+
+.signup-link a {
+  color: black;
+  text-decoration: none;
+  font-weight: 500;
+}
+/* ----------------------------- Content Split --------------------------------- */
+.content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.content.left {
+  width: 50%;
+}
+
+.content.right {
+  width: 50%;
+}
+
+
+
+
+/* ----------------------------- Responsive --------------------------------- */
+@media (max-width: 768px) {
+  .homepage {
+    flex-direction: column;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .homepage {
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    text-align: center;
+  }
+
+  .left-content {
+    width: 100%;
+  }
+
+  .right-content {
+    width: 100%;
+  }
+}
+
+/* ----------------------------- Misc --------------------------------- */
+.hello {
+  color: #FF6B35;
+}
